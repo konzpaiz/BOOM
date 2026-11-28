@@ -59,3 +59,7 @@ Aldo Jaya Pratama| 49-03
 8. Penutup
 
 Aplikasi BOOM dibuat sebagai salah satu project pengembangan perangkat lunak yang berfokus pada solusi transportasi di lingkungan kampus. Melalui project ini, diharapkan mahasiswa dapat memperoleh pengalaman dalam mengembangkan aplikasi berbasis web.
+
+## Screenshot Aplikasi
+
+![Halaman Utama BOOM](screenshots/boom-home.png)
