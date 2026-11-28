@@ -1,27 +1,61 @@
-Nama aplikasi : Boom  Aplikasi ini  adalah aplikasi penyewaan sepeda listrik berbasis digital diarea kampus  diusunan oleh : Faiz Rizqullah Fakhrurrazi, Revanza sapta rabbani Aldo jaya pratama
+BOOM – Aplikasi Penyewaan Sepeda Listrik
+
+Deskripsi Project
+
+BOOM merupakan aplikasi penyewaan sepeda listrik berbasis digital yang dirancang untuk membantu mahasiswa dalam melakukan perjalanan di area kampus. Aplikasi ini dibuat agar mahasiswa bisa berpindah dari satu gedung ke gedung lainnya dengan lebih mudah dan praktis.
 
 1. Latar Belakang
-Di area kampus, mahasiswa sering harus berpindah dari satu gedung ke gedung lain yang jaraknya cukup jauh. Hal ini dapat memakan waktu dan membuat mahasiswa kelelahan, terutama saat jadwal kuliah padat.
-Dengan adanya aplikasi penyewaan sepeda listrik, mahasiswa dapat menyewa sepeda dengan mudah melalui smartphone untuk perjalanan jarak dekat di lingkungan kampus. Selain praktis, sepeda listrik juga ramah lingkungan dan mengurangi penggunaan kendaraan bermotor.
+
+Di area kampus, mahasiswa sering harus berpindah dari satu gedung ke gedung lain yang jaraknya cukup jauh. Hal ini dapat memakan waktu dan membuat mahasiswa kelelahan, terutama ketika jadwal kuliah sedang padat.
+
+Oleh karena itu, dibuatlah aplikasi BOOM sebagai solusi transportasi jarak dekat di lingkungan kampus melalui layanan penyewaan sepeda listrik.
 
 2. Tujuan Aplikasi
 
-Tujuan dari pembuatan aplikasi ini adalah:
-Memudahkan mahasiswa dalam berpindah tempat di area kampus.
-Menghemat waktu perjalanan antar gedung.
-Menyediakan transportasi yang ramah lingkungan.
-Mengurangi kemacetan kendaraan di lingkungan kampus.
+- Memudahkan mahasiswa berpindah tempat di area kampus.
+- Menghemat waktu perjalanan antar gedung.
+- Menyediakan transportasi yang ramah lingkungan.
+- Mengurangi penggunaan kendaraan bermotor di lingkungan kampus.
 
-3. Konsep Aplikasi 
-Aplikasi ini bekerja seperti layanan bike sharing. Mahasiswa dapat:
-Mendaftar atau login ke aplikasi menggunakan akun mahasiswa.
-Melihat lokasi sepeda listrik yang tersedia di sekitar kampus melalui peta.
-Melakukan pemesanan atau scan QR code pada sepeda.
-Menggunakan sepeda untuk perjalanan di area kampus.
-Mengakhiri penyewaan dan melakukan pembayaran melalui aplikasi.
+3. Konsep dan Cara Kerja Aplikasi
 
- | Nama | NIM | Kelas |
-|------|-----|-------|
-| Revanza Sapta Rabbani | 607062500039 | 49-03 |
-| Faiz Rizqullah Fakhrurrazi | 607062500031 | 49-03 |
-| Aldo Jaya Pratama | 607062530008 | 49-03 |
+Aplikasi BOOM menggunakan konsep bike sharing atau penyewaan sepeda bersama.
+
+Pengguna dapat:
+
+1. Mendaftar atau login menggunakan akun mahasiswa.
+2. Melihat lokasi sepeda listrik yang tersedia melalui peta.
+3. Melakukan pemesanan atau scan QR Code pada sepeda.
+4. Menggunakan sepeda untuk perjalanan di area kampus.
+5. Mengakhiri penyewaan dan melakukan pembayaran melalui aplikasi.
+
+4. Teknologi yang Digunakan
+
+- PHP
+- HTML
+- Pengembangan aplikasi berbasis web
+
+5. Solusi yang Ditawarkan
+
+BOOM menawarkan kemudahan dalam mendapatkan transportasi di lingkungan kampus. Dengan konsep penyewaan sepeda listrik, mahasiswa dapat melakukan perjalanan jarak dekat dengan lebih praktis dan membantu mengurangi penggunaan kendaraan bermotor.
+
+6. Struktur Project
+
+- "api/" : Folder API
+- "assets/" : Folder aset aplikasi
+- "config/" : Folder konfigurasi
+- "controllers/" : Folder pengatur proses aplikasi
+- "models/" : Folder model data
+- "views/" : Folder tampilan aplikasi
+- "index.php" : File utama aplikasi
+
+7. Tim Pengembang
+
+Nama| Kelas
+Faiz Rizqullah Fakhrurrazi| 49-03
+Revanza Sapta Rabbani| 49-03
+Aldo Jaya Pratama| 49-03
+
+8. Penutup
+
+Aplikasi BOOM dibuat sebagai salah satu project pengembangan perangkat lunak yang berfokus pada solusi transportasi di lingkungan kampus. Melalui project ini, diharapkan mahasiswa dapat memperoleh pengalaman dalam mengembangkan aplikasi berbasis web.
